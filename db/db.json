@@ -1,0 +1,596 @@
+{
+  "titulos": [
+    {
+      "id": 1,
+      "titulo": "Copa Libertadores da América 2013",
+      "descricaoCurta": "Nos pênaltis, no Mineirão, o Galo bateu o Olimpia e levantou a primeira Libertadores da sua história.",
+      "descricaoCompleta": "Na ida, em Assunção, o Olimpia venceu por 2 a 0. Na volta, no Mineirão, o Atlético devolveu o placar com gols de Jô e Leonardo Silva e levou a decisão aos pênaltis. Nas cobranças, o Galo venceu por 4 a 3 e ergueu a taça pela primeira vez.",
+      "imagem": "assets/img/libertadores-2013.webp",
+      "categoria": "continentais",
+      "ano": "2013",
+      "tags": [
+        "Continentais",
+        "Copa Libertadores da América",
+        "2013"
+      ],
+      "destaque": true,
+      "competicao": "Copa Libertadores da América",
+      "decisao": "Olimpia 2 x 0 Atlético (ida) e Atlético 2 x 0 Olimpia (volta). Pênaltis: 4 a 3",
+      "destaqueCampanha": "Gols de Jô e Leonardo Silva na volta",
+      "partidas": [
+        {
+          "fase": "Jogo de ida",
+          "local": "Defensores del Chaco, Assunção",
+          "placar": "Olimpia 2 x 0 Atlético",
+          "gols": [
+            "Alejandro Silva (Olimpia), 23'",
+            "Wilson Pittoni (Olimpia), 90+4'"
+          ]
+        },
+        {
+          "fase": "Jogo de volta",
+          "local": "Mineirão, Belo Horizonte",
+          "placar": "Atlético 2 x 0 Olimpia",
+          "gols": [
+            "Jô (Atlético), 46'",
+            "Leonardo Silva (Atlético), 85', de cabeça, em cruzamento de Bernard"
+          ],
+          "nota": "Pênaltis: Atlético 4 x 3. Herminio Miranda perdeu a primeira cobrança do Olimpia, e Matías Giménez acertou a trave na quinta."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Recopa Sul-Americana 2014",
+      "descricaoCurta": "Campeão da Libertadores contra campeão da Sul-Americana. O Galo passou pelo Lanús e só decidiu na prorrogação.",
+      "descricaoCompleta": "Na ida, na Argentina, o Atlético venceu o Lanús por 1 a 0, com gol de Tardelli. Na volta, no Mineirão, o Lanús chegou a virar para 3 a 2, mas dois gols contra na prorrogação deram ao Galo o 4 a 3 e o agregado de 5 a 3.",
+      "imagem": "assets/img/recopa_sulamericana2013.webp",
+      "categoria": "continentais",
+      "ano": "2014",
+      "tags": [
+        "Continentais",
+        "Recopa Sul-Americana",
+        "2014"
+      ],
+      "destaque": false,
+      "competicao": "Recopa Sul-Americana",
+      "decisao": "Lanús 0 x 1 Atlético (ida) e Atlético 4 x 3 Lanús (volta, após prorrogação). Agregado: 5 a 3",
+      "destaqueCampanha": "Dois gols contra do Lanús na prorrogação decidiram o título",
+      "partidas": [
+        {
+          "fase": "Jogo de ida",
+          "local": "Estadio Ciudad de Lanús, Argentina",
+          "placar": "Lanús 0 x 1 Atlético",
+          "gols": [
+            "Diego Tardelli (Atlético), 66', em passe de Jô"
+          ]
+        },
+        {
+          "fase": "Jogo de volta",
+          "local": "Mineirão, Belo Horizonte",
+          "placar": "Atlético 4 x 3 Lanús (prorrogação)",
+          "gols": [
+            "Diego Tardelli (Atlético), 4', de pênalti",
+            "Víctor Ayala (Lanús), 8'",
+            "Santiago Silva (Lanús), 25'",
+            "Maicosuel (Atlético), no fim do 1º tempo",
+            "Lautaro Acosta (Lanús), no 2º tempo",
+            "Gustavo Gómez (Lanús, contra), na prorrogação, após cruzamento de Luan",
+            "Víctor Ayala (Lanús, contra), na prorrogação"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Campeonato Brasileiro 1937",
+      "descricaoCurta": "Campeão do Torneio dos Campeões de 1937, título que a CBF só reconheceu como Brasileirão em 2023.",
+      "descricaoCompleta": "Time comandado por Floriano Peixoto, com Kafunga no gol e Paulista como artilheiro da competição. Em seis jogos, o Galo somou 4 vitórias, 1 empate e 1 derrota, com 9 pontos, 18 gols marcados e 11 sofridos. O título do Torneio dos Campeões foi reconhecido oficialmente pela CBF em 2023.",
+      "imagem": "assets/img/brasileiro-1937.png",
+      "categoria": "nacionais",
+      "ano": "1937",
+      "tags": [
+        "Nacionais",
+        "Campeonato Brasileiro (Torneio dos Campeões)",
+        "1937"
+      ],
+      "destaque": false,
+      "competicao": "Campeonato Brasileiro (Torneio dos Campeões)",
+      "decisao": "Torneio dos Campeões: 9 pontos em 6 jogos (4 vitórias, 1 empate, 1 derrota)",
+      "destaqueCampanha": "Paulista, artilheiro com 8 gols",
+      "principais": [
+        {
+          "nome": "Paulista",
+          "detalhe": "Artilheiro do título, com 8 gols, incluindo 4 na vitória por 5 a 0 sobre a Portuguesa."
+        },
+        {
+          "nome": "Guará",
+          "detalhe": "Fez 3 gols na campanha e é lembrado como lenda do clube."
+        },
+        {
+          "nome": "Nicola",
+          "detalhe": "Meio-campista que marcou 3 gols no torneio."
+        },
+        {
+          "nome": "Kafunga",
+          "detalhe": "Goleiro do time campeão, no clube de 1935 a 1954."
+        },
+        {
+          "nome": "Floriano Peixoto",
+          "detalhe": "Treinador que levou o Galo ao título nacional."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titulo": "Campeonato Brasileiro 1971",
+      "descricaoCurta": "Com Telê Santana no comando e o Dadá Maravilha artilheiro, o Galo foi campeão brasileiro vencendo os dois jogos do triangular final.",
+      "descricaoCompleta": "O campeonato terminou com um triangular final entre Atlético, São Paulo e Botafogo, em jogos únicos. O Galo venceu os dois por 1 a 0: no Mineirão, com gol de falta de Oldair, e no Maracanã, com gol de cabeça de Dario, o Dadá Maravilha, que garantiu o título. Dario foi o artilheiro, com 15 gols.",
+      "imagem": "assets/img/brasileiro-1971.webp",
+      "categoria": "nacionais",
+      "ano": "1971",
+      "tags": [
+        "Nacionais",
+        "Campeonato Brasileiro",
+        "1971"
+      ],
+      "destaque": true,
+      "competicao": "Campeonato Brasileiro",
+      "decisao": "Triangular final: Atlético 1 x 0 São Paulo e Atlético 1 x 0 Botafogo",
+      "destaqueCampanha": "Dario, o Dadá Maravilha, artilheiro com 15 gols",
+      "partidas": [
+        {
+          "fase": "Triangular final",
+          "local": "Mineirão, Belo Horizonte",
+          "placar": "Atlético 1 x 0 São Paulo",
+          "gols": [
+            "Oldair (Atlético), de falta"
+          ],
+          "nota": "Renato, goleiro do Galo, fez a defesa decisiva perto do fim."
+        },
+        {
+          "fase": "Triangular final",
+          "local": "Maracanã, Rio de Janeiro",
+          "placar": "Atlético 1 x 0 Botafogo",
+          "gols": [
+            "Dario (Atlético), 18' do 2º tempo, de cabeça, em cruzamento de Humberto Ramos"
+          ],
+          "nota": "O empate bastava, e o gol de Dario garantiu o título."
+        }
+      ],
+      "principais": [
+        {
+          "nome": "Dario (Dadá Maravilha)",
+          "detalhe": "Artilheiro com 15 gols e autor do gol do título, no Maracanã."
+        },
+        {
+          "nome": "Renato",
+          "detalhe": "Goleiro, vindo do Uberlândia, com defesas decisivas, como a da final contra o São Paulo."
+        },
+        {
+          "nome": "Oldair",
+          "detalhe": "Capitão e veterano, fez de falta o gol da vitória sobre o São Paulo."
+        },
+        {
+          "nome": "Wanderley",
+          "detalhe": "Volante premiado com a Bola de Prata."
+        },
+        {
+          "nome": "Humberto Monteiro e Vantuir",
+          "detalhe": "Lateral e zagueiro eleitos entre os melhores da posição no Bola de Prata."
+        },
+        {
+          "nome": "Telê Santana",
+          "detalhe": "Técnico do time, que não recebeu nenhum cartão amarelo ou vermelho no torneio."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "Campeonato Brasileiro 2021",
+      "descricaoCurta": "Depois de 50 anos de espera, o Galo voltou a ser campeão brasileiro, com Cuca no comando e Hulk como craque.",
+      "descricaoCompleta": "Depois de 50 anos , o Galo voltou a ser campeão brasileiro, com 84 pontos em 38 rodadas: 26 vitórias, 6 empates e 6 derrotas. Com Cuca no comando, Hulk foi o artilheiro e craque do campeonato, e sete jogadores do time entraram na seleção do Bola de Prata.",
+      "imagem": "assets/img/brasileiro-2021.webp",
+      "categoria": "nacionais",
+      "ano": "2021",
+      "tags": [
+        "Nacionais",
+        "Campeonato Brasileiro",
+        "2021"
+      ],
+      "destaque": true,
+      "competicao": "Campeonato Brasileiro",
+      "decisao": "84 pontos em 38 rodadas (26 vitórias, 6 empates, 6 derrotas)",
+      "destaqueCampanha": "Hulk, artilheiro e craque do Brasileirão",
+      "principais": [
+        {
+          "nome": "Hulk",
+          "detalhe": "Artilheiro e craque do campeonato, Bola de Ouro e atacante da seleção do Bola de Prata."
+        },
+        {
+          "nome": "Nacho Fernández",
+          "detalhe": "Meio-campista da seleção do Bola de Prata."
+        },
+        {
+          "nome": "Everson",
+          "detalhe": "Goleiro da seleção do Bola de Prata."
+        },
+        {
+          "nome": "Guilherme Arana, Mariano, Junior Alonso e Jair",
+          "detalhe": "Lateral, lateral, zagueiro e volante também na seleção do Bola de Prata."
+        },
+        {
+          "nome": "Matías Zaracho",
+          "detalhe": "Eleito a revelação do campeonato no Bola de Prata."
+        },
+        {
+          "nome": "Cuca",
+          "detalhe": "Eleito o melhor técnico do Brasileirão."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "Copa do Brasil 2014",
+      "descricaoCurta": "Primeiro título do Galo na Copa do Brasil, e em cima do Cruzeiro, vencendo os dois jogos da final.",
+      "descricaoCompleta": "Com Levir Culpi no comando, o Atlético venceu o Cruzeiro por 2 a 0 na ida, com gols de Luan e Dátolo, e por 1 a 0 na volta, com gol de Tardelli, fechando o agregado em 3 a 0. Luan foi o artilheiro do time na campanha, com 5 gols.",
+      "imagem": "assets/img/copadobrasil-2014.webp",
+      "categoria": "nacionais",
+      "ano": "2014",
+      "tags": [
+        "Nacionais",
+        "Copa do Brasil",
+        "2014"
+      ],
+      "destaque": true,
+      "competicao": "Copa do Brasil",
+      "decisao": "Atlético 2 x 0 Cruzeiro (ida) e Atlético 1 x 0 Cruzeiro (volta). Agregado: 3 a 0",
+      "destaqueCampanha": "Luan, artilheiro da campanha com 5 gols",
+      "partidas": [
+        {
+          "fase": "Jogo de ida",
+          "local": "Independência, Belo Horizonte",
+          "placar": "Atlético 2 x 0 Cruzeiro",
+          "gols": [
+            "Luan (Atlético)",
+            "Dátolo (Atlético)"
+          ]
+        },
+        {
+          "fase": "Jogo de volta",
+          "local": "Mineirão, Belo Horizonte",
+          "placar": "Atlético 1 x 0 Cruzeiro",
+          "gols": [
+            "Diego Tardelli (Atlético)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titulo": "Copa do Brasil 2021",
+      "descricaoCurta": "Bicampeão da Copa do Brasil, no mesmo ano em que o Galo levou também o Brasileirão.",
+      "descricaoCompleta": "Na ida, no Mineirão, o Atlético goleou o Athletico-PR por 4 a 0, com gols de Hulk, Keno e dois de Vargas. Na volta, em Curitiba, venceu por 2 a 1, com gols de Keno e Hulk, fechando o agregado em 6 a 1 e levando a taça na mesma temporada em que foi campeão brasileiro.",
+      "imagem": "assets/img/copadobrasil-2021.webp",
+      "categoria": "nacionais",
+      "ano": "2021",
+      "tags": [
+        "Nacionais",
+        "Copa do Brasil",
+        "2021"
+      ],
+      "destaque": false,
+      "competicao": "Copa do Brasil",
+      "decisao": "Atlético 4 x 0 Athletico-PR (ida) e Athletico-PR 1 x 2 Atlético (volta). Agregado: 6 a 1",
+      "destaqueCampanha": "Hulk e Keno marcaram nos dois jogos da final",
+      "partidas": [
+        {
+          "fase": "Jogo de ida",
+          "local": "Mineirão, Belo Horizonte",
+          "placar": "Atlético 4 x 0 Athletico-PR",
+          "gols": [
+            "Hulk (Atlético), 20' do 1º tempo, de pênalti",
+            "Keno (Atlético), 34' do 1º tempo",
+            "Eduardo Vargas (Atlético), 10' do 2º tempo",
+            "Eduardo Vargas (Atlético), 23' do 2º tempo, em passe de Nacho"
+          ]
+        },
+        {
+          "fase": "Jogo de volta",
+          "local": "Arena da Baixada, Curitiba",
+          "placar": "Athletico-PR 1 x 2 Atlético",
+          "gols": [
+            "Keno (Atlético), 24' do 1º tempo",
+            "Hulk (Atlético), 30' do 2º tempo",
+            "Jaderson (Athletico-PR), no fim do jogo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titulo": "Supercopa do Brasil 2022",
+      "descricaoCurta": "Empate em 2 a 2 com o Flamengo e vitória nos pênaltis, com Everson pegando cobrança.",
+      "descricaoCompleta": "Em Cuiabá, o Atlético empatou em 2 a 2 com o Flamengo no tempo normal, com gols de Nacho Fernández e Hulk. A decisão foi para os pênaltis, e o Galo levou o título por 8 a 7.",
+      "imagem": "assets/img/supercopa-2022.webp",
+      "categoria": "nacionais",
+      "ano": "2022",
+      "tags": [
+        "Nacionais",
+        "Supercopa do Brasil",
+        "2022"
+      ],
+      "destaque": false,
+      "competicao": "Supercopa do Brasil",
+      "decisao": "Atlético 2 x 2 Flamengo no tempo normal. Pênaltis: 8 a 7",
+      "destaqueCampanha": "Hulk, eleito o melhor em campo, empatou o jogo no 2º tempo",
+      "partidas": [
+        {
+          "fase": "Final",
+          "local": "Arena Pantanal, Cuiabá",
+          "placar": "Atlético 2 x 2 Flamengo (pênaltis: 8 x 7)",
+          "gols": [
+            "Nacho Fernández (Atlético), 42' do 1º tempo",
+            "Gabigol (Flamengo), 11' do 2º tempo",
+            "Bruno Henrique (Flamengo), 19' do 2º tempo",
+            "Hulk (Atlético), 30' do 2º tempo"
+          ],
+          "nota": "Nos pênaltis, o goleiro Everson defendeu cobranças do Flamengo e ajudou a garantir o título."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "titulo": "Campeonato Mineiro",
+      "descricaoCurta": "Com 50 títulos, o Galo é o maior campeão estadual do futebol brasileiro.",
+      "descricaoCompleta": "São 50 títulos do Campeonato Mineiro, o que faz do Atlético o clube mais vitorioso da história do futebol brasileiro em número de títulos estaduais.",
+      "imagem": "assets/img/campeonato_mineiro.webp",
+      "categoria": "estaduais",
+      "ano": "50 títulos",
+      "anosConquistados": [
+        1915,
+        1926,
+        1927,
+        1931,
+        1932,
+        1936,
+        1938,
+        1939,
+        1941,
+        1942,
+        1946,
+        1947,
+        1949,
+        1950,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1958,
+        1962,
+        1963,
+        1970,
+        1976,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1985,
+        1986,
+        1988,
+        1989,
+        1991,
+        1995,
+        1999,
+        2000,
+        2007,
+        2010,
+        2012,
+        2013,
+        2015,
+        2017,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "tags": [
+        "Estaduais",
+        "Campeonato Mineiro",
+        "50 títulos"
+      ],
+      "destaque": false,
+      "competicao": "Campeonato Mineiro",
+      "decisao": "50 conquistas do Campeonato Mineiro",
+      "destaqueCampanha": "Maior campeão estadual do futebol brasileiro",
+      "tituloConteudo": "O Maior do Estado"
+    },
+    {
+      "id": 10,
+      "titulo": "Copa Conmebol 1992",
+      "descricaoCurta": "O primeiro título internacional do Galo, em cima do Olimpia.",
+      "descricaoCompleta": "Com Procópio Cardozo no comando, o Atlético venceu o Olimpia por 2 a 0 na ida, no Mineirão, com dois gols de Negrini. Na volta, em Assunção, perdeu por 1 a 0, gol de Cavallero, mas o agregado de 2 a 1 garantiu o primeiro título internacional da história do clube.",
+      "imagem": "assets/img/copa_conmebol1992.webp",
+      "categoria": "outras",
+      "ano": "1992",
+      "tags": [
+        "Outras conquistas",
+        "Copa Conmebol",
+        "1992"
+      ],
+      "destaque": false,
+      "competicao": "Copa Conmebol",
+      "decisao": "Atlético 2 x 0 Olimpia (ida) e Olimpia 1 x 0 Atlético (volta). Agregado: 2 a 1",
+      "destaqueCampanha": "Negrini marcou os dois gols da ida",
+      "partidas": [
+        {
+          "fase": "Jogo de ida",
+          "local": "Mineirão, Belo Horizonte",
+          "placar": "Atlético 2 x 0 Olimpia",
+          "gols": [
+            "Negrini (Atlético), 30'",
+            "Negrini (Atlético), 58'"
+          ]
+        },
+        {
+          "fase": "Jogo de volta",
+          "local": "Assunção, Paraguai",
+          "placar": "Olimpia 1 x 0 Atlético",
+          "gols": [
+            "Cavallero (Olimpia), 44' do 2º tempo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "titulo": "Copa Conmebol 1997",
+      "descricaoCurta": "Bicampeão da Conmebol, com goleada de 4 a 1 sobre o Lanús na ida.",
+      "descricaoCompleta": "Na ida, o Atlético goleou o Lanús por 4 a 1 na Argentina, com gols de Bruno, Hernani, Valdir e um gol contra de Serrizuela. Na volta, no Mineirão, empatou em 1 a 1, com gol de Jorginho, fechando o agregado em 5 a 2 e conquistando o bicampeonato da Copa Conmebol.",
+      "imagem": "assets/img/copaconmebol1997.webp",
+      "categoria": "outras",
+      "ano": "1997",
+      "tags": [
+        "Outras conquistas",
+        "Copa Conmebol",
+        "1997"
+      ],
+      "destaque": false,
+      "competicao": "Copa Conmebol",
+      "decisao": "Lanús 1 x 4 Atlético (ida) e Atlético 1 x 1 Lanús (volta). Agregado: 5 a 2",
+      "destaqueCampanha": "Bicampeonato da Copa Conmebol",
+      "partidas": [
+        {
+          "fase": "Jogo de ida",
+          "local": "Estadio Ciudad de Lanús, Argentina",
+          "placar": "Lanús 1 x 4 Atlético",
+          "gols": [
+            "Ariel Ibagaza (Lanús), no 1º tempo",
+            "Bruno (Atlético), no 2º tempo",
+            "José Serrizuela (Lanús, contra), no 2º tempo",
+            "Hernani (Atlético), no 2º tempo",
+            "Valdir (Atlético), no 2º tempo"
+          ]
+        },
+        {
+          "fase": "Jogo de volta",
+          "local": "Mineirão, Belo Horizonte",
+          "placar": "Atlético 1 x 1 Lanús",
+          "gols": [
+            "Jorginho (Atlético), no 1º tempo",
+            "Marcelo Trimarchi (Lanús), no 2º tempo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "titulo": "Copa dos Campeões do Brasil 1978",
+      "descricaoCurta": "Torneio que reuniu antigos campeões brasileiros. O Galo bateu o São Paulo nos pênaltis e ficou com a taça.",
+      "descricaoCompleta": "A Copa dos Campeões foi organizada em 1978 pela CBD e disputada por campeões brasileiros anteriores. O Atlético, campeão de 1971, participou ao lado de Vasco (1974) e São Paulo (1977) e conquistou o título vencendo o São Paulo na final, na disputa de pênaltis.",
+      "imagem": "assets/img/copa_dos_campeoes.webp",
+      "categoria": "outras",
+      "ano": "1978",
+      "tags": [
+        "Outras conquistas",
+        "Copa dos Campeões do Brasil",
+        "1978"
+      ],
+      "destaque": false,
+      "competicao": "Copa dos Campeões do Brasil",
+      "decisao": "Final contra o São Paulo, decidida nos pênaltis",
+      "destaqueCampanha": "Título sobre o São Paulo, campeão brasileiro de 1977"
+    },
+    {
+      "id": 13,
+      "titulo": "Campeonato Brasileiro Série B 2006",
+      "descricaoCurta": "Campeão da Série B com uma rodada de sobra, o Galo voltou para a elite do futebol brasileiro.",
+      "descricaoCompleta": "Com Levir Culpi no comando, o Atlético terminou a Série B de 2006 em primeiro lugar, com 71 pontos: 20 vitórias, 11 empates e 7 derrotas. O título veio com uma vitória por 1 a 0 sobre o Ceará, no Castelão, gol de Marinho, e garantiu o acesso à Série A de 2007.",
+      "imagem": "assets/img/serieb-2006.png",
+      "categoria": "outras",
+      "ano": "2006",
+      "tags": [
+        "Outras conquistas",
+        "Campeonato Brasileiro Série B",
+        "2006"
+      ],
+      "destaque": false,
+      "competicao": "Campeonato Brasileiro Série B",
+      "decisao": "71 pontos em 38 jogos (20 vitórias, 11 empates, 7 derrotas) e acesso à Série A",
+      "destaqueCampanha": "Marinho fez o gol do título contra o Ceará",
+      "principais": [
+        {
+          "nome": "Levir Culpi",
+          "detalhe": "Técnico que assumiu o time em situação difícil e o levou ao título."
+        },
+        {
+          "nome": "Marinho",
+          "detalhe": "Autor do gol da vitória por 1 a 0 sobre o Ceará, que confirmou o título."
+        }
+      ]
+    }
+  ],
+  "categorias": [
+    {
+      "id": "continentais",
+      "nome": "Continentais"
+    },
+    {
+      "id": "nacionais",
+      "nome": "Nacionais"
+    },
+    {
+      "id": "estaduais",
+      "nome": "Estaduais"
+    },
+    {
+      "id": "outras",
+      "nome": "Outras conquistas"
+    }
+  ],
+  "aluno": {
+    "nome": "José Eduardo Lara Luttner",
+    "avatar": "assets/img/jose-perfil.jpg",
+    "avatarAlt": "Foto de José Eduardo Lara Luttner na Arena MRV",
+    "curso": "Ciência da Computação",
+    "instituicao": "PUC Minas",
+    "turma": "Turma 2",
+    "sobreProjeto": "Este site conta a história das conquistas do Atlético Mineiro, dos títulos mais antigos até os mais recentes, com os gols das decisões e os nomes de cada campanha. Escolhi o Galo porque gosto demais da história do meu time e achei legal a ideia de um museu de troféus virtual do Galo.",
+    "redes": [
+      {
+        "nome": "GitHub",
+        "url": "https://github.com/joseluttner"
+      }
+    ],
+    "minibio": "Oi, meu nome é José, tenho 19 anos. Sou estudante de Ciência da Computação da PUC Minas no Lourdes e sou Galo na veia."
+  },
+  "estadio": {
+    "imagem": "assets/img/mrv.webp",
+    "alt": "Arena MRV, casa do Atlético Mineiro"
+  },
+  "usuarios": [
+    {
+      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com",
+      "admin": true,
+      "favoritos": []
+    },
+    {
+      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com",
+      "admin": false,
+      "favoritos": []
+    }
+  ]
+}

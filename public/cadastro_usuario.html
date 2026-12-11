@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crie sua conta no Galo Eterno.">
+  <title>Novo usuário | Galo Eterno</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="auth-page" data-access="guest">
+
+  <main class="auth-box">
+    <a class="auth-logo" href="index.html">Galo Eterno</a>
+    <h1 class="auth-title">Novo usuário</h1>
+
+    <div id="login-message" class="alert d-none" role="alert"></div>
+
+    <form id="register-form" novalidate>
+      <label class="form-label" for="register-name">Nome</label>
+      <input type="text" class="form-control mb-3" id="register-name" autocomplete="name" required>
+
+      <label class="form-label" for="register-username">Usuário</label>
+      <input type="text" class="form-control mb-3" id="register-username" autocomplete="username" required>
+
+      <label class="form-label" for="register-email">E-mail</label>
+      <input type="email" class="form-control mb-3" id="register-email" autocomplete="email" required>
+
+      <label class="form-label" for="register-password">Senha</label>
+      <input type="password" class="form-control mb-3" id="register-password" autocomplete="new-password" required>
+
+      <label class="form-label" for="register-confirm">Confirmar senha</label>
+      <input type="password" class="form-control mb-3" id="register-confirm" autocomplete="new-password" required>
+
+      <button type="submit" class="btn btn-gold auth-button">Cadastrar</button>
+    </form>
+
+    <a class="btn btn-outline-gold auth-button" href="login.html">Voltar para o login</a>
+  </main>
+
+  <script src="assets/scripts/auth.js"></script>
+  <script src="assets/scripts/login.js"></script>
+</body>
+</html>
